@@ -1,0 +1,5 @@
+-r requirements.txt
+py7zr>=0.20,<2
+matplotlib>=3.7,<4
+pyarrow>=14,<30
+openpyxl>=3.1,<4
